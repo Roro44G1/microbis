@@ -165,7 +165,7 @@
           '<div class="footer-col"><h4>' + t.colContact + '</h4><ul>' +
             '<li>' + t.address + '</li>' +
             '<li><a href="mailto:contact@microbis.ro">contact@microbis.ro</a></li>' +
-            '<li><a href="tel:+40269212883">+40 269 212 883</a></li>' +
+            '<li><a href="tel:+40770276406">+40 770 276 406</a></li>' +
           '</ul></div>' +
         '</div>' +
         '<div class="footer-bottom">' +
